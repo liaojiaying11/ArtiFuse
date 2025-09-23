@@ -50,3 +50,7 @@ To test the model, run the following command:
 python  test.py --name test --testset testset --model_path [patch/to/checkpoint] --test_datasets [patch/to/testset]
 ```
 
+
+## Acknowledgements
+Our code is developed based on [AIGCDetectBenchmark](https://github.com/Ekko-zn/AIGCDetectBenchmark?tab=readme-ov-file), [ConvNeXt](https://github.com/facebookresearch/ConvNeXt-V2) and [CLIP](https://github.com/openai/CLIP). Thanks for their wonderful works. 
+
