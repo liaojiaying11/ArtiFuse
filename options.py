@@ -3,8 +3,8 @@ import argparse
 class TrainOpt():
     def __init__(self):
         self.parser = argparse.ArgumentParser(description="Train the FAD_Model.")
-        self.parser.add_argument('--train_index_file', type=str, default=r"../AIGCBench/train", required=False, help='Path to the training index file')
-        self.parser.add_argument('--val_index_file', type=str, default=r"../AIGCBench/test/stable_diffusion_v_1_4", required=False, help='Path to the validation index file')
+        self.parser.add_argument('--trainset', type=str, default=r"progan/train", required=False, help='Path to the training index file')
+        self.parser.add_argument('--valset', type=str, default=r"progan/val", required=False, help='Path to the validation index file')
         self.parser.add_argument('--num_epochs', type=int, default=10, required=False, help='Number of epochs to train')
         self.parser.add_argument('--lr', type=float, default=0.0001, required=False, help='Initial learning rate')
         self.parser.add_argument('--min_lr', type=float, default=1e-6, required=False, help='Minimum learning rate')
@@ -39,7 +39,7 @@ class TestOpt():
                                  help='Batch size for training and validation')
         self.parser.add_argument('--checkpoints_dir', type=str, default='./checkpoints', required=False,
                                  help='Directory to save checkpoints')
-        self.parser.add_argument('--name', type=str, default='drop_out', required=False, help='Name of the experiment')
+        self.parser.add_argument('--name', type=str, default='test', required=False, help='Name of the experiment')
         self.parser.add_argument('--smoothing', type=float, default=0.1, required=False, help='Label smoothing')
         self.parser.add_argument("--test_datasets", type=str, required=True,
                                  help="Comma-separated list of test datasets (e.g., biggan,gaugan)")
