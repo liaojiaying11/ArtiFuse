@@ -47,7 +47,7 @@ python train.py --name test --trainset dataset/progan/train --valset dataset/pro
 ### Testing
 To test the model, run the following command:
 ```
-python  eval.py --name test --testset testset --model_path [patch/to/checkpoint] --test_datasets [patch/to/testset]
+python  eval.py --name test --model_path [patch/to/checkpoint] --test_datasets [patch/to/testset]
 ```
 
 
