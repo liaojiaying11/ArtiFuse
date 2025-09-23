@@ -2,7 +2,12 @@
 
 
 ## Setup 
-Create a virtual eviroment and run:
+
+Clone the respository locally:
+```
+https://github.com/liaojiaying11/ArtiFuse
+```
+Then, create a virtual eviroment and run:
 ```
 pip install -r requirements.txt
 ```
