@@ -1,6 +1,11 @@
 # ArtiFuse: Texture-Aware Artifact Fusion for Generalizable AI-Generated Image Detection
 
 
+
+## Overall Framework
+<p align="center"><img src="docs/Artifuse_overview.jpg" width="800"/></p>
+
+
 ## Setup 
 
 Clone the repository locally:
