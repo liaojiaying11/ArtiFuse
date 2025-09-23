@@ -3,15 +3,15 @@
 
 ## Setup 
 
-Clone the respository locally:
+Clone the repository locally:
 ```
 https://github.com/liaojiaying11/ArtiFuse
 ```
-Then, create a virtual eviroment and run:
+Then, create a virtual environment and run:
 ```
 pip install -r requirements.txt
 ```
-(tested with python 3.10)
+(tested with Python 3.10)
 
 
 ## Dataset
@@ -22,9 +22,9 @@ pip install -r requirements.txt
 We adopt the training set in [CNNSpot](https://github.com/peterwang512/CNNDetection). 
 
 
-### Test Set
+### Testing Set
 
-The whole test set we used in our experiments can be downloaded from [AIGCDetectBenchmark](https://github.com/Ekko-zn/AIGCDetectBenchmark?tab=readme-ov-file).Extract the `.zip` file and place the `testset` directory inside the root directory of this repository.
+The whole test set we used in our experiments can be downloaded from [AIGCDetectBenchmark](https://github.com/Ekko-zn/AIGCDetectBenchmark?tab=readme-ov-file). Extract the `.zip` file and place the `testset` directory inside the root directory of this repository.
 ```
 testset
 ├── ADM
