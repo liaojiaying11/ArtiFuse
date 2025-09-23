@@ -2,7 +2,12 @@
 
 
 ## Setup 
-Create a virtual eviroment and run:
+
+Clone the respository locally:
+```
+https://github.com/liaojiaying11/ArtiFuse
+```
+Then, create a virtual eviroment and run:
 ```
 pip install -r requirements.txt
 ```
@@ -47,7 +52,7 @@ python train.py --name test --trainset dataset/progan/train --valset dataset/pro
 ### Testing
 To test the model, run the following command:
 ```
-python  test.py --name test --testset testset --model_path [patch/to/checkpoint] --test_datasets [patch/to/testset]
+python  eval.py --name test --model_path [patch/to/checkpoint] --test_datasets [patch/to/testset]
 ```
 
 
