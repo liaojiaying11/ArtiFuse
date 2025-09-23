@@ -6,6 +6,16 @@
 <p align="center"><img src="docs/Artifuse_overview.jpg" width="800"/></p>
 
 
+## Requirements
+
+
+Recommended tested environment:
+- CUDA 11.8
+- Python 3.10
+- Pytorch 2.5.1
+
+The code may also run under other compatible versions; however, the above configuration is recommended for best reproducibility.
+
 ## Setup 
 
 Clone the repository locally:
